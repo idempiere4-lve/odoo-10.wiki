@@ -45,8 +45,17 @@ Damos permiso al usuario creado en el paso 2: odoo, para que sea usuario propiet
 	
 chown -R odoo: server
 5.  Instalación de librerías de python  para instalar las dependencias de Odoo Server:
-	
-apt install python-pip python-ldap libxml2-dev libxslt-dev node-less libsasl2-dev libldap2-dev libxslt1-dev python-dev
+
+apt install python-pip python-ldap libxml2-dev libxslt-dev node-less libsasl2-dev libldap2-dev
+
+apt-get install libxml2-dev libxslt1-dev python-dev
+apt-get install zlib1g-dev
+apt-get install python-twisted-web python2.7-dev
+wget https://bootstrap.pypa.io/get-pip.py
+python get-pip.py install
+apt-get build-dep python-lxml
+sudo pip install lxml --upgrade
+
 En algunas ocasiones es bueno actualizamos pip:
 	
 pip install --upgrade pip
