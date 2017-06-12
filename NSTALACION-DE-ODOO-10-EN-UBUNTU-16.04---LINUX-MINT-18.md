@@ -2,6 +2,7 @@ Todos los siguientes comandos los ejecutaremos en una terminal o consola con usu
 1. Actualizando el sistema.
 	
 apt-get update && apt-get upgrade
+
 2. Creando el usuario propio para ejecutar Odoo Server
 	
 adduser --system --home=/opt/odoo --group odoo
@@ -49,8 +50,9 @@ chown -R odoo: server
 apt install python-pip python-ldap libxml2-dev libxslt-dev node-less libsasl2-dev libldap2-dev
 
 apt-get install libxml2-dev libxslt1-dev python-dev
-apt-get install zlib1g-dev
-apt-get install python-twisted-web python2.7-dev
+
+apt-get install zlib1g-dev python-twisted-web python2.7-dev
+
 wget https://bootstrap.pypa.io/get-pip.py
 python get-pip.py install
 apt-get build-dep python-lxml
